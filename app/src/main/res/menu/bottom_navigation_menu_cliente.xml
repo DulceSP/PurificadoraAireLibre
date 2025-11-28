@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/inicioCliente"
+        android:icon="@drawable/ic_home"
+        android:title="" />
+
+    <item
+        android:id="@+id/pedidosFragment"
+        android:icon="@drawable/ic_orders"
+        android:title="" />
+
+    <item
+        android:id="@+id/historialFragment"
+        android:icon="@drawable/ic_history"
+        android:title="" />
+
+    <item
+        android:id="@+id/configuracionFragment"
+        android:icon="@drawable/ic_settings"
+        android:title="" />
+
+</menu>

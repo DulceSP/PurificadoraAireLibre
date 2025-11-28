@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Toldo / marquesina -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M2,5h20v3H2z" />
+
+    <!-- Cuerpo de la tienda -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M3,8h18v11H3z" />
+
+    <!-- Puerta (centrada) -->
+    <path
+        android:fillColor="#007ACC"
+        android:pathData="M10,13h4v6h-4z" />
+
+    <!-- Ventanas izquierda y derecha -->
+    <path
+        android:fillColor="#007ACC"
+        android:pathData="M5,10h3v3H5z" />
+    <path
+        android:fillColor="#007ACC"
+        android:pathData="M16,10h3v3h-3z" />
+
+    <!-- Línea de base / suelo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,20h24v2H0z" />
+</vector>

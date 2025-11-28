@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--style="@style/Widget.Material3.Button.OutlinedButton"-->
+    <!--<style name="MyTextInputLayoutStyle" parent="Widget.Material3.TextInputLayout.OutlinedBox">-->
+    <style name="BotonAccion" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/accion</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">30dp</item>
+        <item name="android:backgroundTint">#FFFFFF</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:textColor">@color/accion</item>
+    </style>
+
+    <style name="BotonAceptar" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/aceptar</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">30dp</item>
+        <item name="android:backgroundTint">#FFFFFF</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:textColor">@color/aceptar</item>
+    </style>
+
+    <style name="BotonCancelar" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/cancelar</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">30dp</item>
+        <item name="android:backgroundTint">#FFFFFF</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:textColor">@color/cancelar</item>
+    </style>
+
+    <style name="BotonAccion2" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">#1976D2</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">30dp</item>
+        <item name="android:backgroundTint">#1976D2</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="BotonCancelar2" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">#B44648</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">30dp</item>
+        <item name="android:backgroundTint">#B44648</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="BotonR" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">#70B2B2</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">30dp</item>
+        <item name="android:backgroundTint">#FFFFFF</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:textColor">#70B2B2</item>
+    </style>
+
+    <style name="TextLayout" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="strokeColor">#70B2B2</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">30dp</item>
+        <item name="android:backgroundTint">#FFFFFF</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:textColor">#70B2B2</item>
+    </style>
+
+    <style name="RadioB" parent="Widget.Material3.CompoundButton.RadioButton">
+        <item name="materialThemeOverlay">@style/TemaBtn</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TemaBtn" parent="">
+        <item name="colorSecondary">#92487A</item>
+        <item name="colorOnSurface">#53629E</item>
+        <item name="colorOnSurfaceVariant">@color/radioB</item>
+        <item name="colorSurface">@android:color/white</item>
+    </style>
+
+    <style name="EditT" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">#70B2B2</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="hintTextColor">#70B2B2</item>
+    </style>
+
+</resources>

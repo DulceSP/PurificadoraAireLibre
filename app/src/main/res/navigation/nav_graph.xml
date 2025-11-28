@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/Login">
+
+    <fragment
+        android:id="@+id/Login"
+        android:name="com.example.purificadorav1.Login"
+        android:label="Inicio de Sesión" >
+        <action
+            android:id="@+id/action_Login_to_Resgistration"
+            app:destination="@id/Resgistration" />
+        <action
+            android:id="@+id/action_Login_to_inicioCliente"
+            app:destination="@id/inicioCliente" />
+        <action
+            android:id="@+id/action_Login_to_InicioRepartidor"
+            app:destination="@id/InicioRepartidor" />
+        <action
+            android:id="@+id/action_Login_to_InicioEmpleado"
+            app:destination="@id/InicioEmpleado" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/Resgistration"
+        android:name="com.example.purificadorav1.Register"
+        android:label="Registro" >
+        <action
+            android:id="@+id/action_Resgistration_to_inicioCliente"
+            app:destination="@id/inicioCliente" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/inicioCliente"
+        android:name="com.example.purificadorav1.inicio"
+        android:label="Inicio" />
+
+    <fragment
+        android:id="@+id/InicioEmpleado"
+        android:name="com.example.purificadorav1.InicioEmpleado"
+        android:label="InicioEmpleado" >
+        <action
+            android:id="@+id/action_InicioEmpleado_to_HistorialEmpleado"
+            app:destination="@id/HistorialEmpleado" />
+        <action
+            android:id="@+id/action_InicioEmpleado_to_PedidosLocalEmpleado"
+            app:destination="@id/PedidosLocalEmpleado" />
+        <action
+            android:id="@+id/action_InicioEmpleado_to_PedidosNewEmpleado"
+            app:destination="@id/PedidosNewEmpleado" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/InicioRepartidor"
+        android:name="com.example.purificadorav1.InicioRepartidor"
+        android:label="InicioRepartidor" >
+        <action
+            android:id="@+id/action_InicioRepartidor_to_PedidosNewRepartidor"
+            app:destination="@id/PedidosNewRepartidor" />
+        <action
+            android:id="@+id/action_InicioRepartidor_to_HistorialEmpleado"
+            app:destination="@id/HistorialEmpleado" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/CompletarPerfil"
+        android:name="com.example.purificadorav1.CompletarPerfil"
+        android:label="Perfil" >
+        <action
+            android:id="@+id/action_CompletarPerfil_to_inicioCliente"
+            app:destination="@id/inicioCliente" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/PedidosNewEmpleado"
+        android:name="com.example.purificadorav1.PedidosNewEmpleado"
+        android:label="PedidosNewEmpleado" >
+        <action
+            android:id="@+id/action_PedidosNewEmpleado_to_InicioEmpleado"
+            app:destination="@id/InicioEmpleado" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/PedidosNewRepartidor"
+        android:name="com.example.purificadorav1.PedidosNewRepartidor"
+        android:label="PedidosNewRepartidor" >
+        <action
+            android:id="@+id/action_PedidosNewRepartidor_to_InicioRepartidor"
+            app:destination="@id/InicioRepartidor" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/PedidosLocalEmpleado"
+        android:name="com.example.purificadorav1.PedidosLocalEmpleado"
+        android:label="PedidosLocalEmpleado" >
+        <action
+            android:id="@+id/action_PedidosLocalEmpleado_to_InicioEmpleado"
+            app:destination="@id/InicioEmpleado" />
+        <action
+            android:id="@+id/action_PedidosLocalEmpleado_to_Incidentes"
+            app:destination="@id/Incidentes" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/HistorialEmpleado"
+        android:name="com.example.purificadorav1.HistorialEmpleado"
+        android:label="HistorialEmpleado" >
+        <action
+            android:id="@+id/action_HistorialEmpleado_to_InicioEmpleado"
+            app:destination="@id/InicioEmpleado" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/Incidentes"
+        android:name="com.example.purificadorav1.Incidentes"
+        android:label="Incidentes" />
+
+    <fragment
+        android:id="@+id/ConfiguracionEmpleados"
+        android:name="com.example.purificadorav1.ConfiguracionEmpleados"
+        android:label="Historial" >
+        <action
+            android:id="@+id/action_ConfiguracionEmpleados_to_InicioRepartidor"
+            app:destination="@id/InicioRepartidor" />
+        <action
+            android:id="@+id/action_ConfiguracionEmpleados_to_InicioEmpleado"
+            app:destination="@id/InicioEmpleado" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pedidosFragment"
+        android:name="com.example.purificadorav1.Pedidos"
+        android:label="Pedidos" >
+        <action
+            android:id="@+id/action_pedidosFragment_to_pedidosEntregaFragment"
+            app:destination="@id/pedidosEntregaFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pedidosEntregaFragment"
+        android:name="com.example.purificadorav1.PedidosEntrega"
+        android:label="Forma de entrega" >
+        <action
+            android:id="@+id/action_pedidosEntregaFragment_to_pedidosFechaHoraFragment"
+            app:destination="@id/pedidosFechaHoraFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pedidosFechaHoraFragment"
+        android:name="com.example.purificadorav1.PedidosFechaHora"
+        android:label="Fecha y hora de entrega" >
+        <action
+            android:id="@+id/action_pedidosFechaHoraFragment_to_inicioCiente"
+            app:destination="@id/inicioCliente" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historialFragment"
+        android:name="com.example.purificadorav1.Historial"
+        android:label="Historial" />
+
+
+    <fragment
+        android:id="@+id/configuracionFragment"
+        android:name="com.example.purificadorav1.Configuracion"
+        android:label="Configuración" >
+        <action
+            android:id="@+id/action_configuracionFragment_to_configuracionTelefonoFragment"
+            app:destination="@id/configuracionTelefonoFragment" />
+        <action
+            android:id="@+id/action_configuracionFragment_to_configuracionDireccionFragment"
+            app:destination="@id/configuracionDireccionFragment" />
+        <action
+            android:id="@+id/action_configuracionFragment_to_configuracionPasswordFragment"
+            app:destination="@id/configuracionPasswordFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/configuracionDireccionFragment"
+        android:name="com.example.purificadorav1.ConfiguracionDireccion"
+        android:label="Direccion" />
+
+    <fragment
+        android:id="@+id/configuracionPasswordFragment"
+        android:name="com.example.purificadorav1.ConfiguracionPassword"
+        android:label="Password" />
+
+    <fragment
+        android:id="@+id/configuracionTelefonoFragment"
+        android:name="com.example.purificadorav1.ConfiguracionTelefono"
+        android:label="Telefono" />
+
+</navigation>
